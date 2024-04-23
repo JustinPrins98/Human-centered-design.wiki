@@ -7,10 +7,12 @@ Deze week heb ik het toepassen van SSML onderzocht, mijn onderzoek heb ik in mij
 
 Ik ben weer begonnen met het maken van een nieuwe showhide functie. Deze functie luistert naar wijzigingen in de gesellecteerd radio buttons met de naam clothingType. Als een radio button wordt gesellecteerd wordt de functie uitgevoerd. Afhankelijk van de gesellecteerd radio button worden er opties getoond of verborgen. Ook wordt de kleuren fieldset getoond.
 
+![image](https://github.com/JustinPrins98/Human-centered-design/assets/118190801/514dda5e-d095-4d8d-b6ee-9e78190d27e8)
 
+Deze javascript functie wordt uitgevoerd wanneer het form met de naam clothingForm wordt verzonden. De geselecteerde waarden voor het kledingtype en de kleur worden opgehaald. Als alle verplichte opties worden geselecteerd, wordt er een resultaat sectie gegenereerd met radio buttons voor elke mogelijke kleding kleur combinatie. Wanneer niet alle verplichte opties zijn geselecteerd wordt er een bericht getoond waarin wordt gevraagd alle verplichte opties te selecteren.
 
 ## De test
-Voor deze week besloot ik mijn vorige prototype helemaal te schappen en met een totaal nieuw prototype te beginnen. Ik wilde eerst iets met SSML doen alleen is dit helaas niet gelukt. Door deze verloren tijd is het mij niet gelukt om het tweede prototype op tijd af te krijgen waardoor ik deze week niet kon gaan testen.
+Omdat ik voor deze week besloot mijn vorige prototype helemaal te schappen en met een totaal nieuw prototype te beginnen had ik uiteindelijk geen prototype om te laten.. Ik wilde eerst iets met SSML doen alleen is dit helaas niet gelukt. Door deze verloren tijd is het mij niet gelukt om het tweede prototype op tijd af te krijgen waardoor ik deze week niet kon gaan testen.
 
 Ik ben wel bij de tests gaan zitten om te kijken welke functies handig of onhandig zijn.
 
