@@ -7,14 +7,17 @@ Deze week ben ik begonnen aan mijn eerste prototype voor Petra. Ik heb besloten 
 
 
 Deze flowchart heb ik in code omgezet en hierbij heb ik de showhide function toegepast die ik ook bij browser technologies heb gemaakt.
+
 ![image](https://github.com/JustinPrins98/Human-centered-design/assets/118190801/00e3ef19-d2c3-43b6-a5e5-ff906837e6d7)
 
 Je begint met het uitkiezen van een kledingstuk, hiervoor gebruik je een filter kledingdeel, kledingstuk en kleuren. Vervolgens kies je een van de resultaten uit en krijg je daarbij matchende kleding te zien.
 
 ### Start state 
+
 ![image](https://github.com/JustinPrins98/Human-centered-design/assets/118190801/abcd38b0-5ec1-4ebb-9e09-5b021fc4cf44)
 
 ### End state
+
 ![image](https://github.com/JustinPrins98/Human-centered-design/assets/118190801/27c9f7c6-8367-4785-9069-0c792992b938)
 
 ## De test
