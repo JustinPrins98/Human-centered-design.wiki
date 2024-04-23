@@ -5,8 +5,13 @@ Deze week ben ik begonnen aan mijn eerste prototype voor Petra. Ik heb besloten 
 [Afbeelding flowchart]
 
 Deze flowchart heb ik in code omgezet en hierbij heb ik de showhide function toegepast die ik ook bij browser technologies heb gemaakt.
-Je begint bij het uitkiezen van een kledingstuk waar je mee wilt begin, hiervoor gebruik je een filter kledingdeel, kledingstuk en kleuren. Vervolgens kies je een kledingstuk uit en krijg je daarbij matchende kleding te zien. 
-[Afbeelding site]
+Je begint bij het uitkiezen van een kledingstuk waar je mee wilt begin, hiervoor gebruik je een filter kledingdeel, kledingstuk en kleuren. Vervolgens kies je een kledingstuk uit en krijg je daarbij matchende kleding te zien.
+
+### Start state 
+![image](https://github.com/JustinPrins98/Human-centered-design/assets/118190801/abcd38b0-5ec1-4ebb-9e09-5b021fc4cf44)
+
+### End state
+![image](https://github.com/JustinPrins98/Human-centered-design/assets/118190801/27c9f7c6-8367-4785-9069-0c792992b938)
 
 ## De test
 De test verliep soepel Petra vond de site goed werken en had niet echt aanmerkingen. Wat ik zelf wel zag was dat het iets onhandiger navigeren was op mobiel. Dit kwam omdat je met de tab op telefoon door alle radio buttons heen moest gaan om bij de volgende fieldset te komen. Op desktop werkte dit anders met de pijltjes toetsen ga je door de radio buttons en met tab ga je naar het volgende fieldset. Dat is het inzicht dat ik uit mijn eigen test heb gehaald ik wil kijken hoe ik het navigeren op telefoon kan verbeteren en of ze bij de volgende test sneller door match proces heen kan gaan. 
@@ -30,6 +35,7 @@ dat de kleding erin stond.
 
 Ik wilde voor nonsense graag de toonhoogte van de NVDA screenreader aanpassen bij specefieke stukjes tekst, dit was helaas niet mogelijk.
 Wel kan ik met de screen reader op telefoon werken en hierbij moet ik onderzoeken of ik SSML kan gebruiken om te pitch aan te passen of te kiezen tussen verschillende stemmen. Denk bijvoorbeeld aan misschien een AI voice van Arnold Schwarzenegger.
+
 
 ## Wat ga ik doen
 Voor week 3 wil ik
