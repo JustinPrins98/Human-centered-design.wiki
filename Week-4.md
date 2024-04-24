@@ -22,11 +22,11 @@ Je kan ook nog kleding toevoegen aan de kledingkast, in dit voorbeeld heb ik de 
 
 ![image](https://github.com/JustinPrins98/Human-centered-design/assets/118190801/6020419b-ab22-4e3f-a237-3ba46fbf9bcd)
 
-Deze functie is gemaakt om een nieuwe item toe te voegen aan een <li> in de kledingkast.
-Het begint door een waarde te krijgen die is ingevoerd in de <input>, eventuele witruimte aan het begin en het einde van de waarde worden verwijderd. Er wordt een nieuw <li> element aangemaakt met hierin de ingevoerde waarde als tekst. Deze waarde wordt vervolgens ook gebruikt als aria-label. Het invoerveld wordt vervolgens weer leeggemaakt om weer nieuwe waardes toe te kunnen voegen.
-
+Deze functie is gemaakt om een nieuwe item toe te voegen aan een lijst in de kledingkast. Het begint door een waarde te krijgen die is ingevoerd in de <input>, eventuele witruimte aan het begin en het einde van de waarde worden verwijderd. Er wordt een nieuw lijst element aangemaakt met hierin de ingevoerde waarde als tekst. Deze waarde wordt vervolgens ook gebruikt als aria-label. Het invoerveld wordt vervolgens weer leeggemaakt om weer nieuwe waardes toe te kunnen voegen.
 
 ### Nonsense
+Om wat nonsense toe te voegen leek het mij leuk om wat AI gegeneerde audio files toe te voegen die ik over bepaalde elementen heen leg. De audio file laat ik afspelen wanneer de gebruiker op een button focust en stopt meteen met spelen wanneer de gebruiker niet meer op de button focust. De link hieronder betreft de site die ik heb gebruikt om deze .wav files te maken.
+https://www.topmediai.com/app/text-to-speech/
 
 
 ### bevindingen test anderen
