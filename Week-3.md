@@ -11,18 +11,26 @@ Ik ben weer begonnen met het maken van een nieuwe showhide functie. Deze functie
 
 Deze javascript functie wordt uitgevoerd wanneer het form met de naam clothingForm wordt verzonden. De geselecteerde waarden voor het kledingtype en de kleur worden opgehaald. Als alle verplichte opties worden geselecteerd, wordt er een resultaat sectie gegenereerd met radio buttons voor elke mogelijke kleding kleur combinatie. Wanneer niet alle verplichte opties zijn geselecteerd wordt er een bericht getoond waarin wordt gevraagd alle verplichte opties te selecteren.
 
+![image](https://github.com/JustinPrins98/Human-centered-design/assets/118190801/d6a5783a-e517-46a1-86c8-9162f3629535)
+
 ## De test
-Omdat ik voor deze week besloot mijn vorige prototype helemaal te schappen en met een totaal nieuw prototype te beginnen had ik uiteindelijk geen prototype om te laten.. Ik wilde eerst iets met SSML doen alleen is dit helaas niet gelukt. Door deze verloren tijd is het mij niet gelukt om het tweede prototype op tijd af te krijgen waardoor ik deze week niet kon gaan testen.
+Omdat ik voor deze week besloot mijn vorige prototype helemaal te schappen en met een totaal nieuw prototype te beginnen had ik uiteindelijk geen prototype om te laten zien. Dit komt omdat mijn prototype nog niet voldoende was uitgewerkt om te testen. Ik wilde namelijk eerst iets met SSML doen alleen is dit helaas niet gelukt. Door deze verloren tijd is het mij niet gelukt om het tweede prototype op tijd af te krijgen waardoor ik deze week niet kon gaan testen.
 
-Ik ben wel bij de tests gaan zitten om te kijken welke functies handig of onhandig zijn.
+Ik ben wel bij de tests gaan zitten om te kijken welke functies handig of onhandig zijn. Daar was een prototype dat mij positief opviel vanwege zijn nonsense dit was het prototype van Ali, die had namelijk verschillende geluidjes die Petra aan het lachen maakte.
 
-### Good
+### positief
 - kledingstuk toevoegen functie.
 - Overzicht pagina geregristeerde kledingstukken. Petra: "Wat handig"
 - Geluiden/ maken het leuker en persoonlijk.
 - Matchen van kleding
 
-### Bad
+Het viel me op dat gekke geluiden het prototype leuker en persoonlijker maakte. Ook was het matchen van kleren een handige functie die ik zelf ook mijn prototype had verwerkt. Aan de hand van de test leek het mij ook handig om een virtuele kledingkast te maken, hier kan Petra kleding toevoegen, verwijderen en uitkiezen ( zonder te matchen ).
+
+### negatief
 - Kleuren kiezer is onhandig.
 
-## Feedbackgesprek 
+## Feedbackgesprek Tamara
+
+## Feedbackgesprek Eric
+
+
