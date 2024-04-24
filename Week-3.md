@@ -33,8 +33,7 @@ Het viel me op dat gekke geluiden het prototype leuker en persoonlijker maakte. 
 
 Bij de test van volgende week wil ik kijken of Petra op mobiel makkelijker/ sneller door mijn matchfunctie heen gaat. Ook wil ik een virtuele closet functie toevoegen en wil ik wat nonsense toevoegen om de web app wat meer persoonlijkheid te geven.
 
-## Feedbackgesprek Tamara
-
-## Feedbackgesprek Eric
+## Feedbackgesprek
+Uit de feedbackgesprekken van deze week heb ik niet erg veel gehaald aangezien ik niet getest heb. Wel heb ik gesproken over mijn eerste iteratie en wat ik wilde aanpassen in mijn volgende prototype. Ik kwam er bijvoorbeeld achter dat navigeren veel tijd kostte in mijn eerste prototype, mijn focus was ook om dat te verbeteren in mijn volgende prototype. Eric vond dit een goed inzicht uit de eerste test en wou graag weten of in het volgende prototype Petra sneller door de test heen zou gaan.
 
 
