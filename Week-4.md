@@ -18,10 +18,12 @@ Je kan ook nog kleding toevoegen aan de kledingkast, in dit voorbeeld heb ik de 
 
 ![image](https://github.com/JustinPrins98/Human-centered-design/assets/118190801/95aef174-069b-4a42-b5b3-46d375f0b4a5)
 
-
-
-
 ### Functies
+
+![image](https://github.com/JustinPrins98/Human-centered-design/assets/118190801/6020419b-ab22-4e3f-a237-3ba46fbf9bcd)
+
+Deze functie is gemaakt om een nieuwe item toe te voegen aan een <li> in de kledingkast.
+Het begint door een waarde te krijgen die is ingevoerd in de <input>, eventuele witruimte aan het begin en het einde van de waarde worden verwijderd. Er wordt een nieuw <li> element aangemaakt met hierin de ingevoerde waarde als tekst. Deze waarde wordt vervolgens ook gebruikt als aria-label. Het invoerveld wordt vervolgens weer leeggemaakt om weer nieuwe waardes toe te kunnen voegen.
 
 
 ### Nonsense
