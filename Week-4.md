@@ -53,14 +53,16 @@ Ook heb ik getest wat er zou gebeuren als ik wat toegankelijkheid zou weghalen. 
 - Aria-hidden"true" op bepaalde elementen getest. Dit werkt niet want het maakt het gehele proces onduidelijker.
 
 ## Technische mankementen eigen test
-- Op telefoon (samsung internet browser) gaat Talkback niet vloeiend door de fieldsets heen. Dit gaat beter op laptop want daar kan je op tab klikken om naar het volgende fieldset te gaan.
+- Op telefoon (samsung internet browser) gaat Talkback niet vloeiend door de fieldsets heen. Dit gaat beter op laptop want daar kan je op tab klikken om naar de volgende fieldset te gaan.
 - Audio files reageerde helemaal niet op telefoon. Op laptop spelen de audio files wel af wanneer je op een knop focust.
 
 ### bevindingen test anderen
-- Hoe beschrijf je kleding met meerdere kleuren.
-- Makkelijk te begrijpen woorden gebruiken. Verzadigd is moeilijk voor te stellen.
+- Hoe beschrijf je kleding met meerdere kleuren of gekke symbolen.
+- Makkelijk te begrijpen woorden gebruiken. Verzadigd is een moeilijk woord om iets bij voor te stellen voor Petra.
 
+### Advies voor een volgende iteratie
+Als er een volgende prototype wordt gemaakt zullen alle technische mankementen opgelost moeten worden, om de web pagina goed werkend te maken op mobiel met Talkback of Voiceover. De navigatie moet altijd makkelijk te vinden zijn ook als je onderaan web pagina staat, dus het lijkt mij handig om onderaan een knop neer te zetten die je terug leid naar de navigatie.
 
+De functionaliteit van het kleren matchen vond Petra erg handig, alleen moet het in de volgende iteratie wel volledig uitgewerkt worden. Aangezien je op dit moment de melding krijgt dat er geen matches zijn gevonden. Ook moet er worden gekeken naar hoe je iets met elkaar laat matchen en hoe je dat bepaald doormiddel van een functie of API. 
 
-
-### Advies voor een volgende itteratie
+In de volgende iteratie moeten sommige elementen een betere 
