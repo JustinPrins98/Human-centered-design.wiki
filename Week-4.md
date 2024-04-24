@@ -65,4 +65,6 @@ Als er een volgende prototype wordt gemaakt zullen alle technische mankementen o
 
 De functionaliteit van het kleren matchen vond Petra erg handig, alleen moet het in de volgende iteratie wel volledig uitgewerkt worden. Aangezien je op dit moment de melding krijgt dat er geen matches zijn gevonden. Ook moet er worden gekeken naar hoe je iets met elkaar laat matchen en hoe je dat bepaald doormiddel van een functie of API. 
 
-In de volgende iteratie moeten sommige elementen een betere 
+In de volgende iteratie moeten sommige elementen een betere benaming krijgen. De verzenden knop kan beter de benaming kledingkeuze verzenden krijgen. Voor Petra is het ook handig dat ze na elke fieldset een overzicht krijgt, van wat ze in de vorige fieldsets heeft geselecteerd. 
+
+De geluiden en AI voices die ik heb toegevoegd vond Petra leuk, in de volgende iteratie zou ik er meer willen toevoegen en Petra de keuze geven om alle AI voices uit te schakelen. Wat mij ook een leuk idee lijkt is als zij zelf de AI voice mag bepalen. 
