@@ -38,15 +38,9 @@ De functie 'stopAudio' controleert of er een actief audio-element is. Als dit kl
 De functie 'playAudioAndStopOthersOnFocus(audioId)' wordt gebruikt als event listener voor het focussen. Het controleert eerst of er al een actief audio-element is en stopt het zo nodig. Vervolgens speelt het de audio af die overeenkomt met de opgegeven audioId.
 
 
+## De test
 
-### bevindingen test anderen
-
-- Hoe beschrijf je kleding met meerdere kleuren.
-- Makkelijk te begrijpen woorden gebruiken. Verzadigd is moeilijk voor te stellen.
-
-
-## bevindingen eigen test
-
+### bevindingen eigen test
 - Andere stemmen maken het leuker en grappiger
 - Het is handig om een optie te maken om andere stemmen uit of aan te zetten.
 - Maak duidelijk op welke fieldset je staat en wat er daarvoor is geselecteerd.
@@ -57,9 +51,14 @@ De functie 'playAudioAndStopOthersOnFocus(audioId)' wordt gebruikt als event lis
 - Aria-hidden"true" op bepaalde elementen getest. Dit had ik niet moeten doen want het maakt dingen onduidelijker.
 
 ## Technische mankementen eigen test
-
 - Op telefoon (samsung internet browser) gaat Talkback niet vloeiend door de fieldsets heen. Dit gaat beter op laptop want daar kan je op tab klikken om naar het volgende fieldset te gaan.
-
 - Audio files reageerde helemaal niet op telefoon. Op laptop spelen de audio files wel af wanneer je op een knop focust.
+
+### bevindingen test anderen
+- Hoe beschrijf je kleding met meerdere kleuren.
+- Makkelijk te begrijpen woorden gebruiken. Verzadigd is moeilijk voor te stellen.
+
+
+
 
 ### Advies voor een volgende itteratie
