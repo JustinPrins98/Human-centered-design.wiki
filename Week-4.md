@@ -26,7 +26,17 @@ Deze functie is gemaakt om een nieuwe item toe te voegen aan een lijst in de kle
 
 ### Nonsense
 Om wat nonsense toe te voegen leek het mij leuk om wat AI gegeneerde audio files toe te voegen die ik over bepaalde elementen heen leg. De audio file laat ik afspelen wanneer de gebruiker op een button focust en stopt meteen met spelen wanneer de gebruiker niet meer op de button focust. De link hieronder betreft de site die ik heb gebruikt om deze .wav files te maken.
+
 https://www.topmediai.com/app/text-to-speech/
+
+![image](https://github.com/JustinPrins98/Human-centered-design/assets/118190801/39bea050-d15d-4bca-88e4-fd7de8639e99)
+
+De functie 'playAudio' zoekt naar een audio-element met het opgegeven audioID en speelt deze af.
+
+De functie 'stopAudio' controleert of er een actief audio-element is. Als dit klopt dan wordt het audio-element gepauzeerd een gereset naar het begin.
+
+De functie 'playAudioAndStopOthersOnFocus(audioId)' wordt gebruikt als event listener voor het focussen. Het controleert eerst of er al een actief audio-element is en stopt het zo nodig. Vervolgens speelt het de audio af die overeenkomt met de opgegeven audioId.
+
 
 
 ### bevindingen test anderen
