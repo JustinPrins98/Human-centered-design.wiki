@@ -31,7 +31,7 @@ Het viel me op dat gekke geluiden het prototype leuker en persoonlijker maakte. 
 
 ## Volgende week
 
-Bij de test van volgende week wil ik kijken of Petra op mobiel makkelijker door mijn match
+Bij de test van volgende week wil ik kijken of Petra op mobiel makkelijker/ sneller door mijn matchfunctie heen gaat. Ook wil ik een virtuele closet functie toevoegen en wil ik wat nonsense toevoegen om de web app wat meer persoonlijkheid te geven.
 
 ## Feedbackgesprek Tamara
 
