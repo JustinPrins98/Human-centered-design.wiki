@@ -37,8 +37,10 @@ De functie 'stopAudio' controleert of er een actief audio-element is. Als dit kl
 
 De functie 'playAudioAndStopOthersOnFocus(audioId)' wordt gebruikt als event listener voor het focussen. Het controleert eerst of er al een actief audio-element is en stopt het zo nodig. Vervolgens speelt het de audio af die overeenkomt met de opgegeven audioId.
 
-
 ## De test
+De laatste test verliep veel soepeler dan mijn eerste test, dit kwam door wat verbeteringen in mijn code. Maar dit kwam ook omdat ik al van tevoren uitlegde aan Petra welke elementen niet goed werkte met Talkback/Voiceover op telefoon en hoe ze dit moest omzeilen. Ik heb ook tegen haar verteld dat in het eindproduct de elementen wel juist moeten werken met Talkback/Voiceover. Dit waren bijvoorbeeld de radio buttons waar je helemaal doorheen moest gaan met tab voordat je bij het volgende fieldset aankwam. Maar dit was ook de audio die niet goed afspeelde op mijn telefoon. Daarom heb ik uiteindelijk mijn tweede functionaliteit op desktop getest want daar werkte het ook. 
+
+Ook heb ik getest wat er zou gebeuren als ik wat toegankelijkheid zou weghalen. Dit heb ik in mijn virtual closet gedaan, ik heb de lijst een aria-hidden gegeven waardoor de screen reader het aantal elementen in de lijst niet uitsprak. Dit wou ik doen om te kijken of Petra sneller door het pagina heen zou gaan, omdat er zo minder gesproken werd op de pagina. Hierdoor werd uiteindelijk alles onduidelijker wat voor mij bevestigd om toch maar overal aria-labels te gebruiken en ze niet uit te schakelen.
 
 ### bevindingen eigen test
 - Andere stemmen maken het leuker en grappiger
@@ -48,7 +50,7 @@ De functie 'playAudioAndStopOthersOnFocus(audioId)' wordt gebruikt als event lis
 - Navigatie bovenin om terug naar home te gaan is top.
 - Zorg ervoor dat de navigatie altijd makkelijk de bereiken is.
 - Andere benamingen ( bijvoorbeeld verzenden kan ook kleding uit de kledingkast halen zijn )
-- Aria-hidden"true" op bepaalde elementen getest. Dit had ik niet moeten doen want het maakt dingen onduidelijker.
+- Aria-hidden"true" op bepaalde elementen getest. Dit werkt niet want het maakt het gehele proces onduidelijker.
 
 ## Technische mankementen eigen test
 - Op telefoon (samsung internet browser) gaat Talkback niet vloeiend door de fieldsets heen. Dit gaat beter op laptop want daar kan je op tab klikken om naar het volgende fieldset te gaan.
