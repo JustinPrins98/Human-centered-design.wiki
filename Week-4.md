@@ -2,7 +2,23 @@
 
 ## Wat heb ik deze week gedaan
 
+Ik heb besloten om een extra functionaliteit aan mijn web app toe te voegen. Deze functionaliteit wordt de virtuele kledingkast. Ook heb ik besloten om nonsense toe te voegen en mijn verslagen af te maken.
+
 ### virtuel closet
+
+De virtuele kleding kast is eigenlijk haar echte kledingkast maar dan digitaal. Hier kan ze kleding toevoegen, verwijderen en sorteren per kledingdeel.
+
+![image](https://github.com/JustinPrins98/Human-centered-design/assets/118190801/f3650e17-0721-4f70-8397-1a9ac6b3e0a9)
+
+Per kledingdeel staan kledingstukken denk aan bovenkleding, onderkleding en ondergoed.
+
+![image](https://github.com/JustinPrins98/Human-centered-design/assets/118190801/02adc04f-1a07-4e9b-a448-8b80a74432d1)
+
+Je kan ook nog kleding toevoegen aan de kledingkast, in dit voorbeeld heb de 
+
+![image](https://github.com/JustinPrins98/Human-centered-design/assets/118190801/95aef174-069b-4a42-b5b3-46d375f0b4a5)
+
+
 
 
 ### Functies
