@@ -14,7 +14,7 @@ Per kledingdeel staan kledingstukken denk aan bovenkleding, onderkleding en onde
 
 ![image](https://github.com/JustinPrins98/Human-centered-design/assets/118190801/02adc04f-1a07-4e9b-a448-8b80a74432d1)
 
-Je kan ook nog kleding toevoegen aan de kledingkast, in dit voorbeeld heb de 
+Je kan ook nog kleding toevoegen aan de kledingkast, in dit voorbeeld heb ik de wollen oranje jas toegevoegd.
 
 ![image](https://github.com/JustinPrins98/Human-centered-design/assets/118190801/95aef174-069b-4a42-b5b3-46d375f0b4a5)
 
