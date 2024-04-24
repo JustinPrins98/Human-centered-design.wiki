@@ -29,6 +29,10 @@ Het viel me op dat gekke geluiden het prototype leuker en persoonlijker maakte. 
 ### negatief
 - Kleuren kiezer is onhandig.
 
+## Volgende week
+
+Bij de test van volgende week wil ik kijken of Petra op mobiel makkelijker door mijn match
+
 ## Feedbackgesprek Tamara
 
 ## Feedbackgesprek Eric
